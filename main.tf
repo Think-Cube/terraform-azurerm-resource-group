@@ -12,6 +12,10 @@ resource "azurerm_management_lock" "this" {
   scope      = azurerm_resource_group.this.id
   lock_level = var.lock.kind
   notes      = var.lock.notes
+
+  # A ReadOnly lock blocks writes under the resource group, so create the lock
+  # last and remove it first.
+  depends_on = [azurerm_role_assignment.this]
 }
 
 resource "azurerm_role_assignment" "this" {

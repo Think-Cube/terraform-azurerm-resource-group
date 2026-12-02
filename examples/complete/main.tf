@@ -17,7 +17,7 @@ data "azurerm_client_config" "current" {}
 
 module "resource_group" {
   # Outside this repository:
-  # source = "git::https://github.com/Think-Cube/terraform-azurerm-resource-group.git?ref=v1.0.0"
+  # source = "git::https://github.com/Think-Cube/terraform-azurerm-resource-group.git?ref=v1.0.1"
   source = "../.."
 
   name     = "rg-example-prod-weu"

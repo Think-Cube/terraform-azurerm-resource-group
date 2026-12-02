@@ -10,7 +10,7 @@ Terraform module for an Azure resource group, with an optional management lock a
 
 ```hcl
 module "resource_group" {
-  source = "git::https://github.com/Think-Cube/terraform-azurerm-resource-group.git?ref=v1.0.0"
+  source = "git::https://github.com/Think-Cube/terraform-azurerm-resource-group.git?ref=v1.0.1"
 
   name     = "rg-app-prod-weu"
   location = "westeurope"
